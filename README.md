@@ -1,2 +1,3 @@
-# sengoku-cuon-ngang
-Game hanh dong sengoku cuon ngang 2D pixel art
+# Sengoku Cuon Ngang
+
+du an dang phat trien
